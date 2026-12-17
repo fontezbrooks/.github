@@ -2,7 +2,8 @@
      Plain, short English. No praise. Nothing that was not tried is called working. -->
 
 <!-- Always. The banner is docs/banner.svg: the name as text, on its own background, so that it reads on GitHub's
-     light and dark page. No outside font, file or script in it. The alt text is the name. -->
+     light and dark page. Write the name as the project itself does; a logo that spells it in paths may stand for it.
+     An icon goes in only when it shows what the project is. No outside font, file or script. The alt text is the name. -->
 <h1 align="center">
   <img src="docs/banner.svg" alt="{{Project name}}" width="560">
 </h1>
@@ -10,9 +11,10 @@
 <!-- Always. Under 120 characters, word for word the GitHub description. Do not say it again in the frame below. -->
 <h4 align="center">{{What it does, and for whom.}}</h4>
 
-<!-- Always three badges. The first two read the repository, so they work for a public one with a LICENSE file that
-     GitHub knows. Private repository, or "All rights reserved": use fixed text for all three, like the third.
-     Fixed text: a space is %20, a dash is two dashes. -->
+<!-- Always three badges. Last commit works for every public repository, the licence only with a LICENSE file that GitHub
+     knows. "All rights reserved": fixed text for the licence, badge/licence-all%20rights%20reserved-blue.
+     Private repository: fixed text for all three. Fixed text: a space is %20, a dash is two dashes. A website's third badge:
+     img.shields.io/website?url={{link}}&amp;label=site&amp;up_message=live&amp;down_message=down, with the link encoded. -->
 <p align="center">
   <img src="https://img.shields.io/github/last-commit/{{owner}}/{{repo}}?style=flat-square" alt="Last commit">
   <img src="https://img.shields.io/github/license/{{owner}}/{{repo}}?style=flat-square&amp;label=licence&amp;color=blue" alt="Licence: {{MIT}}">
@@ -36,7 +38,11 @@
 ---
 
 <!-- Always. Two or three sentences and one picture or GIF. Keep the empty lines: without them GitHub shows the ** as text.
-     A wide picture works best; a tall one pushes Status off the first screen. -->
+     Look at the picture at full size first: no personal data, and still like the project of today, or the caption says so.
+     A wide picture goes below the text, as here. A tall or small one goes before the text instead, with a fixed size:
+     <img src="docs/{{preview.png}}" align="right" height="300" alt="…"> (or width="280"). Its corners must be
+     transparent, or they show on the dark page. A website: the first screen of the live home page at 1440 × 900, wide.
+     A full-page shot can draw a fixed background wrong. -->
 <table><tr><td>
 
 **{{Project name}}** {{does what, how, and what is different about it}}.
@@ -53,12 +59,14 @@
 ## Status
 
 <!-- Always. Live, Working or Paused, in bold. Then where to get it: the store link, the package, or that nothing is
-     released. Then the one thing that was really tried, with its date. -->
+     released. Then the one thing that was really tried, with its date. A website: the address a visitor ends on, and
+     which others lead there. -->
 
 ## Install
 
-<!-- Projects you run yourself. Numbered steps: what is needed, the commands, what to press first.
-     One note for what people miss. A website has "Live at {{link}}" under Status instead. -->
+<!-- Projects you run yourself; "Run it" when there is no release. Numbered steps: what is needed, the commands.
+     One note for what people miss. A website has "Live at {{link}}" under Status instead, and an app from a store its
+     store links; what a developer needs is then a section "Run it" after Limits. -->
 
 1. {{What is needed, with versions.}}
 2. {{Get it and start it:}}
@@ -81,7 +89,8 @@
 
 ## Features
 
-<!-- Apps, tools, plugins. One row and one sentence for each. Long rules and settings go to docs/. -->
+<!-- Apps, tools, plugins. One row and one sentence for each, checked in the code. A button that does nothing yet goes to
+     Limits. Long rules and settings go to docs/. -->
 
 | {{Feature}} | What it does |
 |---|---|
@@ -89,7 +98,8 @@
 
 ## Limits
 
-<!-- Always. What it does not do, and what has not been tried for real. -->
+<!-- Always. What it does not do, and what has not been tried for real. Read the code and a file it wrote: old READMEs
+     miss gaps. One that the visitor has to work around goes into Use too. -->
 
 ## How it is built
 
@@ -98,7 +108,8 @@
 
 ## Tests
 
-<!-- Code projects. The command, what the tests cover, and what a test run or a start touches on the computer. -->
+<!-- Code projects. The command, what the tests cover, and what a test run or a start touches on the computer.
+     A website: whether the tests start a local server or open the live site, and whether they send its forms. -->
 
 ## Docs
 
